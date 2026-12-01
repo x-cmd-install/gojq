@@ -14,25 +14,25 @@ x install gojq
 
 ## 代码洞察
 
-合计: **23,820** 行代码（覆盖前 5 种语言、共 **70** 个文件）。
+合计: **23,886** 行代码（覆盖前 5 种语言、共 **70** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 13,701 | 290 | 902 | 53 |
-| Yaml | 9,386 | 3 | 344 | 5 |
+| Go | 13,721 | 290 | 902 | 53 |
+| Yaml | 9,432 | 3 | 344 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
 | Json | 26 | 0 | 0 | 10 |
 
 ## OpenSSF Scorecard 评分
 
-总评分: **6.2 / 10**
+总评分: **5.9 / 10**
 
 评分最低的几项:
 
 - **Code-Review** (4/10) — Found 12/30 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## 源代码
 
@@ -42,27 +42,27 @@ x install gojq
 ## 发布
 
 - **最新版本**: `v0.12.20` (2026-11-01)
-- **最近提交**: 2026-11-29
+- **最近提交**: 2026-12-01
 - **Release 含资产**: 6 个
 
 ## 流行度
 
-- **Star**: 3,822 · **Fork**: 175 · **开放 issue**: 235 · **贡献者**: 34
+- **Star**: 3,822 · **Fork**: 176 · **开放 issue**: 235 · **贡献者**: 36
 
 ## 累计统计
 
-- **发布数**: 39 · **已合并 PR**: 48 · **开放 PR**: 10 · **已关闭 issue**: 225 · **开放 issue**: 10 · **提交数**: 1824
+- **发布数**: 39 · **已合并 PR**: 50 · **开放 PR**: 8 · **已关闭 issue**: 227 · **开放 issue**: 8 · **提交数**: 1826
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 6 | 2 | 3 | 2 | 9 |
-| last60d | 2026-10-01 | 1 | 14 | 4 | 5 | 2 | 35 |
-| 90d | 2026-09-01 | 1 | 22 | 5 | 7 | 2 | 58 |
-| last180d | 2026-06-03 | 1 | 23 | 7 | 8 | 3 | 72 |
-| 360d | 2025-12-05 | 2 | 24 | 8 | 10 | 3 | 98 |
-| last720d | 2024-12-10 | 3 | 25 | 8 | 20 | 5 | 137 |
+| 30d | 2026-11-01 | 1 | 7 | 0 | 5 | 0 | 11 |
+| last60d | 2026-10-02 | 1 | 16 | 2 | 7 | 0 | 37 |
+| 90d | 2026-09-02 | 1 | 24 | 3 | 9 | 0 | 60 |
+| last180d | 2026-06-04 | 1 | 25 | 5 | 10 | 1 | 74 |
+| 360d | 2025-12-06 | 2 | 26 | 6 | 12 | 1 | 100 |
+| last720d | 2024-12-11 | 3 | 27 | 6 | 22 | 3 | 139 |
 
 ## Release 资产
 
@@ -84,4 +84,4 @@ gojq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261130.yml` · 2026-11-30T09:00:29Z._
+_数据快照: `data/card/261201.yml` · 2026-12-01T18:12:11Z._

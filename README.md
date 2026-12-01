@@ -14,25 +14,25 @@ x install gojq
 
 ## Code insight
 
-Total: **23,820** lines of code across **70** files in the top 5 languages.
+Total: **23,886** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,701 | 290 | 902 | 53 |
-| Yaml | 9,386 | 3 | 344 | 5 |
+| Go | 13,721 | 290 | 902 | 53 |
+| Yaml | 9,432 | 3 | 344 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
 | Json | 26 | 0 | 0 | 10 |
 
 ## OpenSSF Scorecard
 
-Overall score: **6.2 / 10**
+Overall score: **5.9 / 10**
 
 Lowest-scoring checks:
 
 - **Code-Review** (4/10) — Found 12/30 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (0/10) — no effort to earn an OpenSSF best practices badge detected
-- **Branch-Protection** (-1/10) — internal error: error during branchesHandler.setup: internal error: some github tokens can't read classic branch protect…
+- **Security-Policy** (0/10) — security policy file not detected
 
 ## Source
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.20` (2026-11-01)
-- **Last commit**: 2026-11-29
+- **Last commit**: 2026-12-01
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,822 · **Forks**: 175 · **Open issues**: 235 · **Contributors**: 34
+- **Stars**: 3,822 · **Forks**: 176 · **Open issues**: 235 · **Contributors**: 36
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 48 · **Open PRs**: 10 · **Closed issues**: 225 · **Open issues**: 10 · **Commits**: 1824
+- **Releases**: 39 · **Merged PRs**: 50 · **Open PRs**: 8 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1826
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 1 | 6 | 2 | 3 | 2 | 9 |
-| last60d | 2026-10-01 | 1 | 14 | 4 | 5 | 2 | 35 |
-| 90d | 2026-09-01 | 1 | 22 | 5 | 7 | 2 | 58 |
-| last180d | 2026-06-03 | 1 | 23 | 7 | 8 | 3 | 72 |
-| 360d | 2025-12-05 | 2 | 24 | 8 | 10 | 3 | 98 |
-| last720d | 2024-12-10 | 3 | 25 | 8 | 20 | 5 | 137 |
+| 30d | 2026-11-01 | 1 | 7 | 0 | 5 | 0 | 11 |
+| last60d | 2026-10-02 | 1 | 16 | 2 | 7 | 0 | 37 |
+| 90d | 2026-09-02 | 1 | 24 | 3 | 9 | 0 | 60 |
+| last180d | 2026-06-04 | 1 | 25 | 5 | 10 | 1 | 74 |
+| 360d | 2025-12-06 | 2 | 26 | 6 | 12 | 1 | 100 |
+| last720d | 2024-12-11 | 3 | 27 | 6 | 22 | 3 | 139 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T09:00:29Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T18:12:10Z._
