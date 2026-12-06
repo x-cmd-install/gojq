@@ -14,12 +14,12 @@ x install gojq
 
 ## Code insight
 
-Total: **23,886** lines of code across **70** files in the top 5 languages.
+Total: **23,935** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,721 | 290 | 902 | 53 |
-| Yaml | 9,432 | 3 | 344 | 5 |
+| Go | 13,724 | 290 | 902 | 53 |
+| Yaml | 9,478 | 3 | 348 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
 | Json | 26 | 0 | 0 | 10 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.20` (2026-11-01)
-- **Last commit**: 2026-12-01
+- **Last commit**: 2026-12-06
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,824 · **Forks**: 177 · **Open issues**: 235 · **Contributors**: 36
+- **Stars**: 3,824 · **Forks**: 179 · **Open issues**: 235 · **Contributors**: 37
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 50 · **Open PRs**: 8 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1826
+- **Releases**: 39 · **Merged PRs**: 51 · **Open PRs**: 8 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1831
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-05 | 0 | 7 | 0 | 5 | 0 | 11 |
-| last60d | 2026-10-06 | 1 | 16 | 2 | 7 | 0 | 37 |
-| 90d | 2026-09-06 | 1 | 23 | 2 | 9 | 0 | 60 |
-| last180d | 2026-06-08 | 1 | 25 | 5 | 10 | 1 | 74 |
-| 360d | 2025-12-10 | 2 | 26 | 6 | 12 | 1 | 100 |
-| last720d | 2024-12-15 | 3 | 27 | 6 | 22 | 3 | 139 |
+| 30d | 2026-11-06 | 0 | 8 | 0 | 5 | 0 | 0 |
+| last60d | 2026-10-07 | 1 | 16 | 2 | 7 | 0 | 0 |
+| 90d | 2026-09-07 | 1 | 24 | 2 | 9 | 0 | 0 |
+| last180d | 2026-06-09 | 1 | 26 | 5 | 10 | 1 | 0 |
+| 360d | 2025-12-11 | 2 | 27 | 6 | 12 | 1 | 0 |
+| last720d | 2024-12-16 | 3 | 28 | 6 | 22 | 3 | 144 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261205.yml` · 2026-12-05T08:21:06Z._
+_Snapshot: `data/card/261206.yml` · 2026-12-06T08:15:42Z._
