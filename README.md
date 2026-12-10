@@ -14,12 +14,12 @@ x install gojq
 
 ## Code insight
 
-Total: **24,032** lines of code across **70** files in the top 5 languages.
+Total: **24,112** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,748 | 290 | 902 | 53 |
-| Yaml | 9,551 | 3 | 355 | 5 |
+| Go | 13,785 | 293 | 903 | 53 |
+| Yaml | 9,594 | 3 | 356 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
 | Json | 26 | 0 | 0 | 10 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.20` (2026-11-01)
-- **Last commit**: 2026-12-08
+- **Last commit**: 2026-12-09
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,826 · **Forks**: 182 · **Open issues**: 235 · **Contributors**: 39
+- **Stars**: 3,827 · **Forks**: 184 · **Open issues**: 235 · **Contributors**: 41
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 53 · **Open PRs**: 9 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1835
+- **Releases**: 39 · **Merged PRs**: 56 · **Open PRs**: 9 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1838
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-09 | 0 | 10 | 1 | 5 | 0 | 20 |
-| last60d | 2026-10-10 | 1 | 18 | 3 | 7 | 0 | 42 |
-| 90d | 2026-09-10 | 1 | 25 | 3 | 9 | 0 | 67 |
-| last180d | 2026-06-12 | 1 | 28 | 6 | 10 | 1 | 81 |
-| 360d | 2025-12-14 | 2 | 29 | 7 | 12 | 1 | 109 |
-| last720d | 2024-12-19 | 3 | 30 | 7 | 22 | 3 | 148 |
+| 30d | 2026-11-10 | 0 | 13 | 1 | 5 | 0 | 23 |
+| last60d | 2026-10-11 | 1 | 21 | 3 | 7 | 0 | 45 |
+| 90d | 2026-09-11 | 1 | 28 | 3 | 9 | 0 | 70 |
+| last180d | 2026-06-13 | 1 | 31 | 6 | 10 | 1 | 84 |
+| 360d | 2025-12-15 | 2 | 32 | 7 | 12 | 1 | 112 |
+| last720d | 2024-12-20 | 3 | 33 | 7 | 22 | 2 | 151 |
 
 ## Release assets
 
@@ -75,23 +75,6 @@ Lowest-scoring checks:
 | [gojq_v0.12.20_windows_amd64.zip](https://github.com/itchyny/gojq/releases/download/v0.12.20/gojq_v0.12.20_windows_amd64.zip) | 2.6 MiB | `native/win/x64` |
 | [gojq_v0.12.20_windows_arm64.zip](https://github.com/itchyny/gojq/releases/download/v0.12.20/gojq_v0.12.20_windows_arm64.zip) | 2.3 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **81** distros on [repology.org](https://repology.org/project/gojq). **28** are ✅ on the latest upstream release, **44** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.12.20` | ✅ latest |
-| Debian 14 | `0.12.13` | 🪦 legacy |
-| Debian 13 | `0.12.13` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.12.13` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.13` | ⚠️ outdated |
-| Homebrew | `0.12.20` | ✅ latest |
-| Fedora rawhide | `0.12.20` | ✅ latest |
-| Nix unstable | `0.12.20` | ✅ latest |
-| Alpine edge | `0.12.20` | ✅ latest |
-| openSUSE Tumbleweed | `0.12.20` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gojq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261209.yml` · 2026-12-09T11:51:39Z._
+_Snapshot: `data/card/261210.yml` · 2026-12-10T16:27:46Z._
