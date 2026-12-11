@@ -14,12 +14,12 @@ x install gojq
 
 ## Code insight
 
-Total: **24,112** lines of code across **70** files in the top 5 languages.
+Total: **24,117** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
 | Go | 13,785 | 293 | 903 | 53 |
-| Yaml | 9,594 | 3 | 356 | 5 |
+| Yaml | 9,599 | 3 | 356 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
 | Json | 26 | 0 | 0 | 10 |
@@ -42,7 +42,7 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.20` (2026-11-01)
-- **Last commit**: 2026-12-09
+- **Last commit**: 2026-12-11
 - **Assets in release**: 6
 
 ## Popularity
@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 39 · **Merged PRs**: 56 · **Open PRs**: 9 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1838
+- **Releases**: 39 · **Merged PRs**: 56 · **Open PRs**: 9 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1839
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-10 | 0 | 13 | 1 | 5 | 0 | 23 |
-| last60d | 2026-10-11 | 1 | 21 | 3 | 7 | 0 | 45 |
-| 90d | 2026-09-11 | 1 | 28 | 3 | 9 | 0 | 70 |
-| last180d | 2026-06-13 | 1 | 31 | 6 | 10 | 1 | 84 |
-| 360d | 2025-12-15 | 2 | 32 | 7 | 12 | 1 | 112 |
-| last720d | 2024-12-20 | 3 | 33 | 7 | 22 | 2 | 151 |
+| 30d | 2026-11-11 | 0 | 13 | 1 | 5 | 0 | 24 |
+| last60d | 2026-10-12 | 1 | 21 | 3 | 7 | 0 | 46 |
+| 90d | 2026-09-12 | 1 | 28 | 3 | 9 | 0 | 71 |
+| last180d | 2026-06-14 | 1 | 31 | 6 | 10 | 1 | 85 |
+| 360d | 2025-12-16 | 2 | 32 | 7 | 12 | 1 | 113 |
+| last720d | 2024-12-21 | 3 | 33 | 7 | 22 | 2 | 152 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261210.yml` · 2026-12-10T16:27:46Z._
+_Snapshot: `data/card/261211.yml` · 2026-12-11T15:42:24Z._
