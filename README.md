@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 0 | 13 | 1 | 5 | 0 | 24 |
-| last60d | 2026-10-12 | 1 | 21 | 3 | 7 | 0 | 46 |
-| 90d | 2026-09-12 | 1 | 28 | 3 | 9 | 0 | 71 |
-| last180d | 2026-06-14 | 1 | 31 | 6 | 10 | 1 | 85 |
-| 360d | 2025-12-16 | 2 | 32 | 7 | 12 | 1 | 113 |
-| last720d | 2024-12-21 | 3 | 33 | 7 | 22 | 2 | 152 |
+| 30d | 2026-11-12 | 0 | 12 | 1 | 5 | 0 | 24 |
+| last60d | 2026-10-13 | 1 | 21 | 2 | 7 | 0 | 46 |
+| 90d | 2026-09-13 | 1 | 27 | 3 | 9 | 0 | 71 |
+| last180d | 2026-06-15 | 1 | 31 | 6 | 10 | 1 | 85 |
+| 360d | 2025-12-17 | 2 | 32 | 7 | 12 | 1 | 113 |
+| last720d | 2024-12-22 | 3 | 33 | 7 | 22 | 2 | 152 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T15:42:24Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T15:16:48Z._
