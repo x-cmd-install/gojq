@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,827 · **Forks**: 185 · **Open issues**: 235 · **Contributors**: 42
+- **Stars**: 3,827 · **Forks**: 189 · **Open issues**: 235 · **Contributors**: 42
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 59 · **Open PRs**: 9 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1848
+- **Releases**: 40 · **Merged PRs**: 59 · **Open PRs**: 11 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1848
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-15 | 1 | 15 | 1 | 5 | 0 | 31 |
-| last60d | 2026-10-16 | 2 | 24 | 1 | 7 | 0 | 51 |
-| 90d | 2026-09-16 | 2 | 30 | 3 | 8 | 0 | 74 |
-| last180d | 2026-06-18 | 2 | 34 | 6 | 10 | 1 | 94 |
-| 360d | 2025-12-20 | 3 | 34 | 7 | 12 | 1 | 122 |
-| last720d | 2024-12-25 | 4 | 36 | 7 | 22 | 2 | 161 |
+| 30d | 2026-11-16 | 1 | 13 | 3 | 4 | 0 | 31 |
+| last60d | 2026-10-17 | 2 | 24 | 3 | 7 | 0 | 51 |
+| 90d | 2026-09-17 | 2 | 29 | 5 | 8 | 0 | 74 |
+| last180d | 2026-06-19 | 2 | 34 | 8 | 10 | 1 | 94 |
+| 360d | 2025-12-21 | 3 | 34 | 9 | 12 | 1 | 122 |
+| last720d | 2024-12-26 | 4 | 36 | 9 | 22 | 2 | 161 |
 
 ## Release assets
 
@@ -75,23 +75,6 @@ Lowest-scoring checks:
 | [gojq_v0.12.21_windows_amd64.zip](https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_amd64.zip) | 2.6 MiB | `native/win/x64` |
 | [gojq_v0.12.21_windows_arm64.zip](https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_arm64.zip) | 2.3 MiB | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **81** distros on [repology.org](https://repology.org/project/gojq). **10** are ✅ on the latest upstream release, **62** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `0.12.20` | ⚠️ outdated |
-| Debian 14 | `0.12.13` | 🪦 legacy |
-| Debian 13 | `0.12.13` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.12.13` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.13` | ⚠️ outdated |
-| Homebrew | `0.12.21` | ✅ latest |
-| Fedora rawhide | `0.12.20` | ⚠️ outdated |
-| Nix unstable | `0.12.20` | ⚠️ outdated |
-| Alpine edge | `0.12.20` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.12.20` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `gojq` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -101,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261215.yml` · 2026-12-15T19:58:56Z._
+_Snapshot: `data/card/261216.yml` · 2026-12-16T15:44:08Z._
