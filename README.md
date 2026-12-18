@@ -14,11 +14,11 @@ x install gojq
 
 ## Code insight
 
-Total: **24,211** lines of code across **70** files in the top 5 languages.
+Total: **24,248** lines of code across **70** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 13,838 | 297 | 905 | 53 |
+| Go | 13,875 | 299 | 906 | 53 |
 | Yaml | 9,640 | 3 | 357 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v0.12.21` (2026-12-15)
-- **Last commit**: 2026-12-15
+- **Last commit**: 2026-12-17
 - **Assets in release**: 6
 
 ## Popularity
 
-- **Stars**: 3,827 · **Forks**: 189 · **Open issues**: 235 · **Contributors**: 42
+- **Stars**: 3,827 · **Forks**: 189 · **Open issues**: 235 · **Contributors**: 43
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 59 · **Open PRs**: 11 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1848
+- **Releases**: 40 · **Merged PRs**: 60 · **Open PRs**: 10 · **Closed issues**: 227 · **Open issues**: 8 · **Commits**: 1850
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 1 | 13 | 3 | 4 | 0 | 31 |
-| last60d | 2026-10-17 | 2 | 24 | 3 | 7 | 0 | 51 |
-| 90d | 2026-09-17 | 2 | 29 | 5 | 8 | 0 | 74 |
-| last180d | 2026-06-19 | 2 | 34 | 8 | 10 | 1 | 94 |
-| 360d | 2025-12-21 | 3 | 34 | 9 | 12 | 1 | 122 |
-| last720d | 2024-12-26 | 4 | 36 | 9 | 22 | 2 | 161 |
+| 30d | 2026-11-18 | 1 | 14 | 2 | 4 | 0 | 33 |
+| last60d | 2026-10-19 | 2 | 21 | 2 | 7 | 0 | 53 |
+| 90d | 2026-09-19 | 2 | 29 | 4 | 8 | 0 | 76 |
+| last180d | 2026-06-21 | 2 | 35 | 7 | 10 | 1 | 96 |
+| 360d | 2025-12-23 | 3 | 35 | 7 | 12 | 1 | 124 |
+| last720d | 2024-12-28 | 4 | 37 | 8 | 22 | 2 | 163 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T15:44:08Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T05:48:19Z._
