@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2636263,
       "digest": "sha256:f2dce3efa7e0a12313137483815694f470b14b1b7a51301f87e446daec4fdbae",
-      "download_count": 30,
+      "download_count": 34,
       "created_at": "2026-12-15T00:17:31Z",
       "updated_at": "2026-12-15T00:17:32Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_darwin_amd64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2391931,
       "digest": "sha256:9b011774ce2593d8248a19047b54b5f400ba3eb36c6d0eab783594d3ce8f2a29",
-      "download_count": 77,
+      "download_count": 101,
       "created_at": "2026-12-15T00:17:31Z",
       "updated_at": "2026-12-15T00:17:32Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_darwin_arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2598302,
       "digest": "sha256:065ba52401a5fdc1f3e475ba392c55783c5752a4779c0a1e8359fc94a7b53e5f",
-      "download_count": 428,
+      "download_count": 552,
       "created_at": "2026-12-15T00:17:31Z",
       "updated_at": "2026-12-15T00:17:32Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_linux_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 2312641,
       "digest": "sha256:5744531e1a09dfad12547c6a828d4e132753a45a97485b9ea61e1caa88743ba0",
-      "download_count": 97,
+      "download_count": 134,
       "created_at": "2026-12-15T00:17:31Z",
       "updated_at": "2026-12-15T00:17:32Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2698534,
       "digest": "sha256:14526e40c8f35bef513b314c5c48caef855dd968ca835c768e1bbdfb21d7a305",
-      "download_count": 111,
+      "download_count": 137,
       "created_at": "2026-12-15T00:17:31Z",
       "updated_at": "2026-12-15T00:17:32Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2376807,
       "digest": "sha256:1b409e167e25c92996c8b8e5d2b974f4024f45c863c81db4a6adb5fb6d72ed17",
-      "download_count": 33,
+      "download_count": 35,
       "created_at": "2026-12-15T00:17:32Z",
       "updated_at": "2026-12-15T00:17:33Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_arm64.zip"
