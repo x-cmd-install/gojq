@@ -14,12 +14,12 @@ x install gojq
 
 ## 代码洞察
 
-合计: **24,716** 行代码（覆盖前 5 种语言、共 **70** 个文件）。
+合计: **24,745** 行代码（覆盖前 5 种语言、共 **70** 个文件）。
 
 | 语言 | 代码 | 注释 | 空行 | 文件数 |
 |------|-----:|-----:|-----:|------:|
-| Go | 14,119 | 304 | 916 | 53 |
-| Yaml | 9,875 | 3 | 368 | 5 |
+| Go | 14,140 | 305 | 917 | 53 |
+| Yaml | 9,883 | 3 | 368 | 5 |
 | Happy | 617 | 0 | 45 | 1 |
 | Makefile | 79 | 0 | 23 | 1 |
 | Json | 26 | 0 | 0 | 10 |
@@ -47,22 +47,22 @@ x install gojq
 
 ## 流行度
 
-- **Star**: 3,837 · **Fork**: 205 · **开放 issue**: 237 · **贡献者**: 52
+- **Star**: 3,837 · **Fork**: 207 · **开放 issue**: 237 · **贡献者**: 53
 
 ## 累计统计
 
-- **发布数**: 40 · **已合并 PR**: 75 · **开放 PR**: 3 · **已关闭 issue**: 231 · **开放 issue**: 6 · **提交数**: 1870
+- **发布数**: 40 · **已合并 PR**: 77 · **开放 PR**: 4 · **已关闭 issue**: 231 · **开放 issue**: 6 · **提交数**: 1872
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 1 | 27 | 2 | 5 | 0 | 44 |
-| last60d | 2026-10-28 | 2 | 33 | 2 | 7 | 0 | 55 |
-| 90d | 2026-09-28 | 2 | 41 | 2 | 9 | 0 | 90 |
-| last180d | 2026-06-30 | 2 | 50 | 3 | 13 | 0 | 114 |
-| 360d | 2026-01-01 | 3 | 50 | 3 | 15 | 0 | 141 |
-| last720d | 2025-01-06 | 4 | 52 | 3 | 25 | 1 | 183 |
+| 30d | 2026-11-28 | 1 | 29 | 3 | 5 | 0 | 46 |
+| last60d | 2026-10-29 | 2 | 35 | 3 | 7 | 0 | 57 |
+| 90d | 2026-09-29 | 2 | 43 | 3 | 9 | 0 | 92 |
+| last180d | 2026-07-01 | 2 | 52 | 4 | 13 | 0 | 116 |
+| 360d | 2026-01-02 | 3 | 52 | 4 | 15 | 0 | 143 |
+| last720d | 2025-01-07 | 4 | 54 | 4 | 25 | 1 | 185 |
 
 ## Release 资产
 
@@ -75,23 +75,6 @@ x install gojq
 | [gojq_v0.12.21_windows_amd64.zip](https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_amd64.zip) | 2.6 MiB | `native/win/x64` |
 | [gojq_v0.12.21_windows_arm64.zip](https://github.com/itchyny/gojq/releases/download/v0.12.21/gojq_v0.12.21_windows_arm64.zip) | 2.3 MiB | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/gojq) 上共有 **82** 个发行版报告此项目。**17** 个 ✅ 已是最新上游版本，**57** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `0.12.20` | ⚠️ outdated |
-| Debian 14 | `0.12.20` | ⚠️ outdated |
-| Debian 13 | `0.12.13` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `0.12.13` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `0.12.13` | ⚠️ outdated |
-| Homebrew | `0.12.21` | ✅ latest |
-| Fedora rawhide | `0.12.21` | ✅ latest |
-| Nix unstable | `0.12.21` | ✅ latest |
-| Alpine edge | `0.12.20` | ⚠️ outdated |
-| openSUSE Tumbleweed | `0.12.21` | ✅ latest |
-
 ## 改进这些数据
 
 gojq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `gojq` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -101,4 +84,4 @@ gojq 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261227.yml` · 2026-12-27T06:16:46Z._
+_数据快照: `data/card/261228.yml` · 2026-12-28T07:11:33Z._
