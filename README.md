@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 3,837 · **Forks**: 207 · **Open issues**: 237 · **Contributors**: 53
+- **Stars**: 3,837 · **Forks**: 208 · **Open issues**: 238 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 40 · **Merged PRs**: 77 · **Open PRs**: 4 · **Closed issues**: 231 · **Open issues**: 6 · **Commits**: 1872
+- **Releases**: 40 · **Merged PRs**: 77 · **Open PRs**: 7 · **Closed issues**: 231 · **Open issues**: 7 · **Commits**: 1872
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 1 | 29 | 3 | 5 | 0 | 46 |
-| last60d | 2026-10-29 | 2 | 35 | 3 | 7 | 0 | 57 |
-| 90d | 2026-09-29 | 2 | 43 | 3 | 9 | 0 | 92 |
-| last180d | 2026-07-01 | 2 | 52 | 4 | 13 | 0 | 116 |
-| 360d | 2026-01-02 | 3 | 52 | 4 | 15 | 0 | 143 |
-| last720d | 2025-01-07 | 4 | 54 | 4 | 25 | 1 | 185 |
+| 30d | 2026-11-29 | 1 | 28 | 6 | 3 | 1 | 46 |
+| last60d | 2026-10-30 | 2 | 35 | 6 | 7 | 1 | 57 |
+| 90d | 2026-09-30 | 2 | 43 | 6 | 9 | 1 | 92 |
+| last180d | 2026-07-02 | 2 | 52 | 7 | 13 | 1 | 116 |
+| 360d | 2026-01-03 | 3 | 52 | 7 | 15 | 1 | 143 |
+| last720d | 2025-01-08 | 4 | 54 | 7 | 25 | 2 | 185 |
 
 ## Release assets
 
@@ -84,4 +84,4 @@ Install metadata for gojq lives in the [x-cmd/install](https://github.com/x-cmd/
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T07:11:31Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:47:05Z._
