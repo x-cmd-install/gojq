@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 2248727,
       "digest": "sha256:24e805a5c93d3113a8c5818be18c0704b226420594454785b7e18af8d012a573",
-      "download_count": 7,
+      "download_count": 15,
       "created_at": "2027-01-01T02:48:05Z",
       "updated_at": "2027-01-01T02:48:05Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_darwin_amd64.zip"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 2042620,
       "digest": "sha256:e4b5612b41bae25f4bca62bd7a5cb2d7faa85f57b2e0262715464e33c3e8f62e",
-      "download_count": 7,
+      "download_count": 21,
       "created_at": "2027-01-01T02:48:05Z",
       "updated_at": "2027-01-01T02:48:08Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_darwin_arm64.zip"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 2212065,
       "digest": "sha256:5975d84a24810d1f91d0a1dac7f636c481e711b2553117068cd68880d2e1dfb8",
-      "download_count": 16,
+      "download_count": 91,
       "created_at": "2027-01-01T02:48:05Z",
       "updated_at": "2027-01-01T02:48:06Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_linux_amd64.tar.gz"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 1966227,
       "digest": "sha256:e1e6224213a1e666862172ebfb0e64c3d14d411e6b0c50b138fcdf5056527254",
-      "download_count": 11,
+      "download_count": 32,
       "created_at": "2027-01-01T02:48:05Z",
       "updated_at": "2027-01-01T02:48:06Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_linux_arm64.tar.gz"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 2290875,
       "digest": "sha256:1bd46ed272584de853f5e919336263f6b52628457323d8c6ef3275dfe834f604",
-      "download_count": 15,
+      "download_count": 64,
       "created_at": "2027-01-01T02:48:05Z",
       "updated_at": "2027-01-01T02:48:09Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_windows_amd64.zip"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 2019216,
       "digest": "sha256:229f22c92ecdcfea2aeb5cbdeea1355f017d98809b31d2f4722043265c11d4e3",
-      "download_count": 11,
+      "download_count": 17,
       "created_at": "2027-01-01T02:48:06Z",
       "updated_at": "2027-01-01T02:48:06Z",
       "browser_download_url": "https://github.com/itchyny/gojq/releases/download/v0.12.22/gojq_v0.12.22_windows_arm64.zip"
@@ -255,5 +255,17 @@
   ],
   "tarball_url": "https://api.github.com/repos/itchyny/gojq/tarball/v0.12.22",
   "zipball_url": "https://api.github.com/repos/itchyny/gojq/zipball/v0.12.22",
-  "body": "* fix function scope of modules to be isolated from other modules\n* fix `modulemeta` function to report search paths as written in the module\n* fix arguments of custom functions overwritten by later calls\n* fix string interpolation using functions defined by the user\n* fix path tracking for custom functions that share a built-in name\n* fix duplicate entries in `builtins` function with custom functions\n* fix destructuring in `reduce` and `foreach` within path expressions\n* fix optional indexing by query to evaluate the index against the input\n* fix breaking out of an outer label shadowed by an inner label of the same name\n* fix panic on label with identity body\n* fix stack imbalance on alternative operator with variable followed by constant\n* fix deleting paths from nil slices and maps, and `delpaths` function to\n  report an error without panic after deleting other paths\n* fix string indexing to preserve invalid UTF-8 bytes\n* fix `ascii_downcase` and `ascii_upcase` functions to preserve binary strings\n* fix `implode` function to emit replacement character for negative fractional code points\n* fix `@html` format to escape the null character\n* fix `contains` function to compare different booleans without an error\n* fix division of large integers with a finite fractional quotient\n* fix addition with null to keep the precision of number literals\n* fix outputting large numbers in YAML output\n* fix `input_filename` function after reading all files and stdin with `-n` option\n* fix reporting input read errors as parse errors\n* fix line number of query errors with leading newlines\n* fix alignment of error carets after tabs\n* fix parse error locations when stdin starts at a nonzero file offset\n* fix parsing short options with an argument like `-r=true`,\n  and to reject arguments of `--args` and `--jsonargs` options\n* fix nil pointer panic when `ModuleLoader` does not implement `LoadModule`\n* fix `gojq.Preview` to propagate non-limit panics on invalid types\n* support `-f -` to read the query from stdin\n* improve performance of string indexing and encoding small JSON objects\n"
+  "body": "* fix function scope of modules to be isolated from other modules\n* fix `modulemeta` function to report search paths as written in the module\n* fix arguments of custom functions overwritten by later calls\n* fix string interpolation using functions defined by the user\n* fix path tracking for custom functions that share a built-in name\n* fix duplicate entries in `builtins` function with custom functions\n* fix destructuring in `reduce` and `foreach` within path expressions\n* fix optional indexing by query to evaluate the index against the input\n* fix breaking out of an outer label shadowed by an inner label of the same name\n* fix panic on label with identity body\n* fix stack imbalance on alternative operator with variable followed by constant\n* fix deleting paths from nil slices and maps, and `delpaths` function to\n  report an error without panic after deleting other paths\n* fix string indexing to preserve invalid UTF-8 bytes\n* fix `ascii_downcase` and `ascii_upcase` functions to preserve binary strings\n* fix `implode` function to emit replacement character for negative fractional code points\n* fix `@html` format to escape the null character\n* fix `contains` function to compare different booleans without an error\n* fix division of large integers with a finite fractional quotient\n* fix addition with null to keep the precision of number literals\n* fix outputting large numbers in YAML output\n* fix `input_filename` function after reading all files and stdin with `-n` option\n* fix reporting input read errors as parse errors\n* fix line number of query errors with leading newlines\n* fix alignment of error carets after tabs\n* fix parse error locations when stdin starts at a nonzero file offset\n* fix parsing short options with an argument like `-r=true`,\n  and to reject arguments of `--args` and `--jsonargs` options\n* fix nil pointer panic when `ModuleLoader` does not implement `LoadModule`\n* fix `gojq.Preview` to propagate non-limit panics on invalid types\n* support `-f -` to read the query from stdin\n* improve performance of string indexing and encoding small JSON objects\n",
+  "reactions": {
+    "url": "https://api.github.com/repos/itchyny/gojq/releases/506063335/reactions",
+    "total_count": 1,
+    "+1": 0,
+    "-1": 0,
+    "laugh": 0,
+    "hooray": 1,
+    "confused": 0,
+    "heart": 0,
+    "rocket": 0,
+    "eyes": 0
+  }
 }
